@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TrilhaNetAzureDesafio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff46f14214eed78e7c97df9a0d160a8e73aae4e6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7bfd6a4c80c322e979ca4e4cf51a35d18a363b4f")]
 [assembly: System.Reflection.AssemblyProductAttribute("TrilhaNetAzureDesafio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TrilhaNetAzureDesafio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
